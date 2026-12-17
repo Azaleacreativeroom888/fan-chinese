@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>画廊 | 墨韵漫画</title>
+<style>
+:root{
+  --red:#a8343a; --red-deep:#7a2228; --red-soft:#e9c9c3;
+  --paper:#faf3e6; --paper-dk:#f0e3c8; --ink:#2b1d1b; --gold:#c4a25a; --brown:#5a2e24;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;background:var(--paper);color:var(--ink);line-height:1.8}
+a{text-decoration:none;color:inherit}
+
+/* header */
+header{background:var(--red-deep);border-bottom:4px solid var(--gold)}
+.header-in{max-width:1000px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.logo{display:flex;align-items:center;gap:12px;color:#fbefe0}
+.seal{width:40px;height:40px;background:var(--red);border:2px solid #fbefe0;border-radius:4px;display:grid;place-items:center;font-size:22px;font-weight:700}
+.logo b{font-size:1.3rem;letter-spacing:.2em}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:#f3dfd0;padding:6px 14px;border-radius:3px;font-size:.95rem;letter-spacing:.1em}
+nav a:hover,nav a.on{background:var(--red);color:#fff}
+
+/* title */
+.page-title{background:var(--red);color:#fbefe0;text-align:center;padding:40px 20px 34px}
+.page-title h1{font-size:2rem;letter-spacing:.35em;padding-left:.35em}
+.page-title p{margin-top:8px;letter-spacing:.1em;font-size:.95rem;opacity:.9}
+
+main{max-width:1000px;margin:36px auto 60px;padding:0 20px}
+
+/* filter */
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:30px}
+.tab{font:inherit;font-size:.92rem;letter-spacing:.15em;padding:6px 20px;background:#fff;color:var(--brown);border:2px solid var(--red-soft);border-radius:2px;cursor:pointer}
+.tab:hover{border-color:var(--red)}
+.tab.on{background:var(--red);border-color:var(--red);color:#fff}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}
+.item{background:#fff;border:1px solid var(--red-soft);border-top:4px solid var(--red);padding:10px;transition:transform .18s,box-shadow .18s}
+.item:hover{transform:translateY(-3px);box-shadow:0 6px 0 var(--red-soft)}
+.item.hide{display:none}
+.thumb{aspect-ratio:3/4;background:var(--red-soft);display:grid;place-items:center;color:var(--red-deep);font-size:.85rem;letter-spacing:.2em;margin-bottom:10px;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.item h3{font-size:1rem}
+.item p{font-size:.82rem;color:#7a6058}
+.tag{display:inline-block;font-size:.72rem;background:var(--red);color:#fff;padding:0 8px;border-radius:2px;margin-bottom:4px}
+.tag.ill{background:var(--brown)}
+.tag.sk{background:var(--gold);color:var(--brown)}
+
+.note{margin-top:36px;text-align:center;font-size:.85rem;color:#8a6a62}
+
+footer{background:var(--red-deep);color:#e8cfc2;text-align:center;padding:24px 20px;font-size:.85rem;letter-spacing:.1em;border-top:4px solid var(--gold)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="index.html"><span class="seal">漫</span><b>墨韵漫画</b></a>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="translation.html">翻译日志</a>
+      <a href="blog.html">博客</a>
+      <a class="on" href="gallery.html">画廊</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-title">
+  <h1>画廊</h1>
+  <p>原创漫画 · 插画 · 草稿</p>
+</div>
+
+<main>
+  <div class="tabs">
+    <button class="tab on" data-f="all">全部</button>
+    <button class="tab" data-f="manga">漫画</button>
+    <button class="tab" data-f="ill">插画</button>
+    <button class="tab" data-f="sk">草稿</button>
+  </div>
+
+  <div class="grid">
+    <!-- 画像を入れるときは <div class="thumb">作品图片</div> を <div class="thumb"><img src="画像ファイル名" alt="作品名"></div> に差し替える -->
+    <a class="item" data-c="manga" href="#">
+      <div class="thumb">作品图片</div>
+      <span class="tag">漫画</span>
+      <h3>作品标题 一</h3>
+      <p>2026.11.14</p>
+    </a>
+    <a class="item" data-c="manga" href="#">
+      <div class="thumb">作品图片</div>
+      <span class="tag">漫画</span>
+      <h3>作品标题 二</h3>
+      <p>2026.11.10</p>
+    </a>
+    <a class="item" data-c="ill" href="#">
+      <div class="thumb">作品图片</div>
+      <span class="tag ill">插画</span>
+      <h3>作品标题 三</h3>
+      <p>2026.11.05</p>
+    </a>
+    <a class="item" data-c="ill" href="#">
+      <div class="thumb">作品图片</div>
+      <span class="tag ill">插画</span>
+      <h3>作品标题 四</h3>
+      <p>2026.10.28</p>
+    </a>
+    <a class="item" data-c="sk" href="#">
+      <div class="thumb">作品图片</div>
+      <span class="tag sk">草稿</span>
+      <h3>作品标题 五</h3>
+      <p>2026.10.20</p>
+    </a>
+    <a class="item" data-c="sk" href="#">
+      <div class="thumb">作品图片</div>
+      <span class="tag sk">草稿</span>
+      <h3>作品标题 六</h3>
+      <p>2026.10.15</p>
+    </a>
+  </div>
+
+  <p class="note">更多作品陆续更新中</p>
+</main>
+
+<footer>© 2026 Azalea Creative Room ｜ 墨韵漫画</footer>
+
+<script>
+var tabs=document.querySelectorAll('.tab'),items=document.querySelectorAll('.item');
+tabs.forEach(function(t){
+  t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('on')});
+    t.classList.add('on');
+    var f=t.getAttribute('data-f');
+    items.forEach(function(i){
+      i.classList.toggle('hide',f!=='all'&&i.getAttribute('data-c')!==f);
+    });
+  });
+});
+</script>
+</body>
+</html>
