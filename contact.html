@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>链接与联系 | 墨韵漫画</title>
+<style>
+:root{
+  --red:#a8343a; --red-deep:#7a2228; --red-soft:#e9c9c3;
+  --paper:#faf3e6; --paper-dk:#f0e3c8; --ink:#2b1d1b; --gold:#c4a25a; --brown:#5a2e24;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;background:var(--paper);color:var(--ink);line-height:1.8}
+a{text-decoration:none;color:inherit}
+
+/* header */
+header{background:var(--red-deep);border-bottom:4px solid var(--gold)}
+.header-in{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.logo{display:flex;align-items:center;gap:12px;color:#fbefe0}
+.seal{width:40px;height:40px;background:var(--red);border:2px solid #fbefe0;border-radius:4px;display:grid;place-items:center;font-size:22px;font-weight:700}
+.logo b{font-size:1.3rem;letter-spacing:.2em}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:#f3dfd0;padding:6px 14px;border-radius:3px;font-size:.95rem;letter-spacing:.1em}
+nav a:hover,nav a.on{background:var(--red);color:#fff}
+
+/* title */
+.page-title{background:var(--red);color:#fbefe0;text-align:center;padding:40px 20px 34px}
+.page-title h1{font-size:2rem;letter-spacing:.3em;padding-left:.3em}
+.page-title .en{margin-top:4px;font-size:.8rem;letter-spacing:.3em;opacity:.8}
+.page-title p{margin-top:10px;font-size:.95rem;letter-spacing:.1em}
+
+main{max-width:900px;margin:40px auto 60px;padding:0 20px}
+.label{display:flex;align-items:center;gap:12px;font-size:.9rem;letter-spacing:.2em;color:var(--red-deep);font-weight:700;margin-bottom:16px}
+.label::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--red-soft),transparent)}
+
+/* link cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-bottom:38px}
+.card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--red-soft);border-left:4px solid var(--red);padding:14px 16px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 5px 0 var(--red-soft)}
+.icon{width:44px;height:44px;flex-shrink:0;display:grid;place-items:center;font-size:24px;background:var(--paper);border:1px solid var(--red-soft);border-radius:3px}
+.txt{flex:1;min-width:0}
+.name{display:block;font-weight:700;color:var(--red-deep);font-size:.98rem}
+.desc{display:block;font-size:.8rem;color:#7a6058;line-height:1.5}
+.arrow{color:var(--red-soft);font-size:1.2rem;transition:color .2s,transform .2s}
+.card:hover .arrow{color:var(--red);transform:translateX(3px)}
+
+/* form */
+.form-card{background:#fff;border:2px solid var(--paper-dk);border-top:4px solid var(--red);box-shadow:5px 5px 0 var(--paper-dk);padding:26px 28px;margin-bottom:30px}
+.intro{font-size:.92rem;color:#6b5450;margin-bottom:22px}
+.group{margin-bottom:18px}
+.group label{display:block;font-size:.85rem;letter-spacing:.15em;color:var(--brown);font-weight:700;margin-bottom:6px}
+.req{color:var(--red);font-style:normal}
+.input,.textarea{width:100%;font:inherit;font-size:.95rem;color:var(--ink);background:var(--paper);border:1px solid var(--red-soft);border-radius:2px;padding:10px 14px;outline:none;transition:border-color .2s,box-shadow .2s}
+.input:focus,.textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(168,52,58,.12)}
+.textarea{resize:vertical;min-height:140px}
+.field-error{display:block;font-size:.78rem;color:var(--red);margin-top:4px}
+.submit{font:inherit;font-size:.95rem;letter-spacing:.2em;color:#fff;background:var(--red);border:none;border-radius:2px;padding:10px 30px;cursor:pointer;transition:background .2s}
+.submit:hover{background:var(--red-deep)}
+.submit:disabled{opacity:.5;cursor:not-allowed}
+.success{background:#f4e6d0;border:1px solid var(--gold);padding:14px 18px;text-align:center;color:var(--brown);margin-bottom:18px}
+.error-global{background:#f6dcd8;border:1px solid var(--red);padding:10px 16px;color:var(--red-deep);font-size:.88rem;margin-bottom:16px}
+
+.back{display:inline-block;color:var(--red);font-weight:700;font-size:.9rem}
+.back:hover{text-decoration:underline}
+
+footer{background:var(--red-deep);color:#e8cfc2;text-align:center;padding:24px 20px;font-size:.78rem;line-height:1.9;border-top:4px solid var(--gold)}
+footer p{max-width:800px;margin:0 auto 8px;opacity:.9}
+footer .copy{letter-spacing:.1em;font-size:.85rem;opacity:1;margin-top:12px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="index.html"><span class="seal">漫</span><b>墨韵漫画</b></a>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="translation.html">翻译日志</a>
+      <a href="blog.html">博客</a>
+      <a href="gallery.html">画廊</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-title">
+  <h1>链接与联系</h1>
+  <div class="en">LINKS &amp; CONTACT</div>
+  <p>如有联系，请通过下方的社交平台或表单。</p>
+</div>
+
+<main>
+
+  <p class="label">漫画 · 插画发布网站</p>
+  <div class="grid">
+    <a class="card" href="https://rookie.shonenjump.com/users/14728546961183734555" target="_blank" rel="noopener">
+      <div class="icon">📚</div>
+      <div class="txt"><span class="name">Jump Rookie</span><span class="desc">连载原创漫画</span></div>
+      <span class="arrow">›</span>
+    </a>
+    <a class="card" href="https://www.pixiv.net/users/105728284" target="_blank" rel="noopener">
+      <div class="icon">🎨</div>
+      <div class="txt"><span class="name">Pixiv</span><span class="desc">同人创作发布在这里</span></div>
+      <span class="arrow">›</span>
+    </a>
+  </div>
+
+  <p class="label">社交平台 · 其他</p>
+  <div class="grid">
+    <a class="card" href="https://bsky.app/profile/azaleaazalea88.bsky.social" target="_blank" rel="noopener">
+      <div class="icon">🦋</div>
+      <div class="txt"><span class="name">Bluesky</span><span class="desc">近况与作品通知</span></div>
+      <span class="arrow">›</span>
+    </a>
+    <a class="card" href="https://www.youtube.com/@LilyPopins0512" target="_blank" rel="noopener">
+      <div class="icon">🎬</div>
+      <div class="txt"><span class="name">YouTube（リリポピ）</span><span class="desc">视频频道</span></div>
+      <span class="arrow">›</span>
+    </a>
+    <a class="card" href="https://lilipopi.github.io/lilypopins/" target="_blank" rel="noopener">
+      <div class="icon">🌸</div>
+      <div class="txt"><span class="name">リリポピ的主页</span><span class="desc">另一个网站</span></div>
+      <span class="arrow">›</span>
+    </a>
+  </div>
+
+  <p class="label">Azalea72 的网站</p>
+  <div class="grid">
+    <a class="card" href="https://azaleacreativeroom888.github.io/storyreviewazalea/" target="_blank" rel="noopener">
+      <div class="icon">📖</div>
+      <div class="txt"><span class="name">书评网站</span><span class="desc">书、动画、电影、游戏、小说的备忘录</span></div>
+      <span class="arrow">›</span>
+    </a>
+    <a class="card" href="https://azaleacreativeroom888.github.io/fan-english/" target="_blank" rel="noopener">
+      <div class="icon">🍔</div>
+      <div class="txt"><span class="name">English Site</span><span class="desc">面向英语使用者和学习者的网站</span></div>
+      <span class="arrow">›</span>
+    </a>
+    <a class="card" href="https://azaleacreativeroom888.github.io/fan-watercolor/" target="_blank" rel="noopener">
+      <div class="icon">☁️</div>
+      <div class="txt"><span class="name">水彩画网站</span><span class="desc">水彩画作品</span></div>
+      <span class="arrow">›</span>
+    </a>
+  </div>
+
+  <p class="label">联系表单</p>
+  <div class="form-card">
+    <p class="intro">有问题或感想，欢迎通过这里告诉我。<br>消息会发送到我的邮箱，我会尽快回复。</p>
+
+    <div data-fs-success class="success" style="display:none;">✦ 消息已发送，谢谢！</div>
+    <div data-fs-error class="error-global" style="display:none;"></div>
+
+    <form id="contact-form" action="https://formspree.io/f/maqvpvoz" method="POST">
+      <div class="group">
+        <label for="name">姓名</label>
+        <input class="input" type="text" id="name" name="name" placeholder="Azalea72" required>
+      </div>
+      <div class="group">
+        <label for="email">邮箱 <em class="req">*</em></label>
+        <input class="input" type="email" id="email" name="email" data-fs-field placeholder="example@email.com" required>
+        <span data-fs-error="email" class="field-error"></span>
+      </div>
+      <div class="group">
+        <label for="message">留言 <em class="req">*</em></label>
+        <textarea class="textarea" id="message" name="message" data-fs-field placeholder="请输入留言……" rows="6" required></textarea>
+        <span data-fs-error="message" class="field-error"></span>
+      </div>
+      <button class="submit" type="submit" data-fs-submit-btn>📮 发送</button>
+    </form>
+  </div>
+
+  <a class="back" href="index.html">← 回到首页</a>
+</main>
+
+<footer>
+  <p>本网站刊载的图片、文字及作品，禁止用于 AI 学习、描摹（照搬构图）、未经许可的转载及二次使用。请勿擅自转载或引用截图。</p>
+  <p>Please refrain from using any images, text, or works on this website for AI training, tracing, unauthorized reproduction, redistribution, or secondary use.</p>
+  <p class="copy">© 2026 Azalea Creative Room ｜ 墨韵漫画</p>
+</footer>
+
+<script>
+  window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+  formspree('initForm', { formElement: '#contact-form', formId: 'maqvpvoz' });
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+</body>
+</html>
