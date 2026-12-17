@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>勉强的一句话博客 | 墨韵漫画</title>
+<style>
+:root{
+  --red:#a8343a; --red-deep:#7a2228; --red-soft:#e9c9c3;
+  --paper:#faf3e6; --paper-dk:#f0e3c8; --ink:#2b1d1b; --gold:#c4a25a; --brown:#5a2e24;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun","Hiragino Mincho ProN","Yu Mincho",serif;background:var(--paper);color:var(--ink);line-height:1.8}
+a{text-decoration:none;color:inherit}
+
+/* header */
+header{background:var(--red-deep);border-bottom:4px solid var(--gold);position:sticky;top:0;z-index:50}
+.header-in{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.logo{display:flex;align-items:center;gap:12px;color:#fbefe0}
+.seal{width:40px;height:40px;background:var(--red);border:2px solid #fbefe0;border-radius:4px;display:grid;place-items:center;font-size:22px;font-weight:700}
+.logo b{font-size:1.3rem;letter-spacing:.2em}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:#f3dfd0;padding:6px 14px;border-radius:3px;font-size:.95rem;letter-spacing:.1em}
+nav a:hover,nav a.on{background:var(--red);color:#fff}
+
+.stripe{height:12px;background:repeating-linear-gradient(90deg,var(--red) 0 18px,var(--gold) 18px 36px,var(--paper) 36px 54px,var(--red-deep) 54px 72px)}
+
+/* page title */
+.page-title{background:var(--brown);color:#fbefe0;text-align:center;padding:40px 20px 34px}
+.page-title h1{font-size:1.9rem;letter-spacing:.2em;color:var(--gold)}
+.page-title p{margin-top:8px;font-size:.95rem;opacity:.85;letter-spacing:.08em}
+
+/* entries */
+.container{max-width:760px;margin:44px auto 64px;padding:0 20px;display:flex;flex-direction:column;gap:22px}
+.back{color:var(--red);font-weight:700;font-size:.9rem}
+.back:hover{text-decoration:underline}
+.entry{background:#fff;border:2px solid var(--brown);box-shadow:5px 5px 0 var(--paper-dk);transition:transform .18s,box-shadow .18s}
+.entry:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--red-soft)}
+.entry-head{background:var(--gold);border-bottom:2px solid var(--brown);padding:8px 18px}
+.entry-date{font-weight:700;letter-spacing:.15em;color:var(--brown);font-size:.95rem}
+.entry-body{padding:18px 20px 20px}
+.entry-body p{font-size:.97rem}
+.entry-body strong{color:var(--red)}
+.divider{display:flex;align-items:center;gap:12px;color:var(--brown);opacity:.4}
+.divider::before,.divider::after{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,var(--brown) 0 6px,transparent 6px 12px)}
+
+footer{background:var(--red-deep);color:#e8cfc2;text-align:center;padding:24px 20px;font-size:.85rem;letter-spacing:.1em;border-top:4px solid var(--gold)}
+@media(max-width:640px){header{position:static}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="index.html"><span class="seal">漫</span><b>墨韵漫画</b></a>
+    <nav>
+      <a href="index.html">首页</a>
+      <a class="on" href="translation.html">翻译日志</a>
+      <a href="blog.html">博客</a>
+      <a href="gallery.html">画廊</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<div class="stripe"></div>
+<div class="page-title">
+  <h1>✍️ 勉強のひとことブログ</h1>
+  <p>每日学习笔记 — 日々の勉強メモ</p>
+</div>
+<div class="stripe"></div>
+
+<div class="container">
+  <a class="back" href="translation.html">← 回到翻译日志</a>
+
+  <div class="entry">
+    <div class="entry-head"><span class="entry-date">2026 · 11 · 14</span></div>
+    <div class="entry-body"><p>ここに勉強のひとことを書く。<strong>強調したい言葉</strong>は太字にできる。</p></div>
+  </div>
+
+  <div class="divider"><span>•</span></div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="entry-date">2026 · 11 · 13</span></div>
+    <div class="entry-body"><p>日記の内容をここに書く。</p></div>
+  </div>
+
+  <!-- 追加エントリーはここにコピペで増やす（新しい日付を上に） -->
+  <!--
+  <div class="divider"><span>•</span></div>
+  <div class="entry">
+    <div class="entry-head"><span class="entry-date">2026 · MM · DD</span></div>
+    <div class="entry-body"><p>日記の内容をここに書く。</p></div>
+  </div>
+  -->
+</div>
+
+<footer>© 2026 Azalea Creative Room ｜ 墨韵漫画</footer>
+
+</body>
+</html>
